@@ -1,0 +1,10 @@
+# セール価格をチェックしたいゲーム（1行に1つ、App ID [任意でメモ]）
+5279840 SCRAPSCRAP
+3446770 桜降る代に決闘を ~絢爛競演~
+3681610 ドラゴンクエストモンスターズ4
+2379780 Balatro
+1473350 (the) Gnorp Apologue
+2666510 Rusty's Retirement
+1267910 Melvor Idle
+1091500 サイバーパンク2077
+2947440 SILENT HILL f

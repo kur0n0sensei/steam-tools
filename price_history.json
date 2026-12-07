@@ -1,0 +1,287 @@
+[
+  {
+    "timestamp": "2026-12-07T20:45:27+09:00",
+    "items": [
+      {
+        "appid": "5279840",
+        "memo": "SCRAPSCRAP",
+        "name": "SCRAPSCRAP",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1150,
+        "final": 920,
+        "discount": 20
+      },
+      {
+        "appid": "3446770",
+        "memo": "桜降る代に決闘を ~絢爛競演~",
+        "name": "桜降る代に決闘を ~絢爛競演~ ",
+        "status": "ok",
+        "is_free": false,
+        "initial": 3000,
+        "final": 3000,
+        "discount": 0
+      },
+      {
+        "appid": "3681610",
+        "memo": "ドラゴンクエストモンスターズ4",
+        "name": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+        "status": "ok",
+        "is_free": false,
+        "initial": 7700,
+        "final": 7700,
+        "discount": 0
+      },
+      {
+        "appid": "2379780",
+        "memo": "Balatro",
+        "name": "Balatro",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1700,
+        "final": 1700,
+        "discount": 0
+      },
+      {
+        "appid": "1473350",
+        "memo": "(the) Gnorp Apologue",
+        "name": "(the) Gnorp Apologue",
+        "status": "ok",
+        "is_free": false,
+        "initial": 720,
+        "final": 720,
+        "discount": 0
+      },
+      {
+        "appid": "2666510",
+        "memo": "Rusty's Retirement",
+        "name": "Rusty's Retirement",
+        "status": "ok",
+        "is_free": false,
+        "initial": 750,
+        "final": 750,
+        "discount": 0
+      },
+      {
+        "appid": "1267910",
+        "memo": "Melvor Idle",
+        "name": "Melvor Idle",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1200,
+        "final": 480,
+        "discount": 60
+      },
+      {
+        "appid": "1091500",
+        "memo": "サイバーパンク2077",
+        "name": "サイバーパンク2077",
+        "status": "ok",
+        "is_free": false,
+        "initial": 8778,
+        "final": 2633,
+        "discount": 70
+      },
+      {
+        "appid": "2947440",
+        "memo": "SILENT HILL f",
+        "name": "SILENT HILL f",
+        "status": "ok",
+        "is_free": false,
+        "initial": 8580,
+        "final": 2402,
+        "discount": 72
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T20:45:46+09:00",
+    "items": [
+      {
+        "appid": "5279840",
+        "memo": "SCRAPSCRAP",
+        "name": "SCRAPSCRAP",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1150,
+        "final": 920,
+        "discount": 20
+      },
+      {
+        "appid": "3446770",
+        "memo": "桜降る代に決闘を ~絢爛競演~",
+        "name": "桜降る代に決闘を ~絢爛競演~ ",
+        "status": "ok",
+        "is_free": false,
+        "initial": 3000,
+        "final": 3000,
+        "discount": 0
+      },
+      {
+        "appid": "3681610",
+        "memo": "ドラゴンクエストモンスターズ4",
+        "name": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+        "status": "ok",
+        "is_free": false,
+        "initial": 7700,
+        "final": 7700,
+        "discount": 0
+      },
+      {
+        "appid": "2379780",
+        "memo": "Balatro",
+        "name": "Balatro",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1700,
+        "final": 1700,
+        "discount": 0
+      },
+      {
+        "appid": "1473350",
+        "memo": "(the) Gnorp Apologue",
+        "name": "(the) Gnorp Apologue",
+        "status": "ok",
+        "is_free": false,
+        "initial": 720,
+        "final": 720,
+        "discount": 0
+      },
+      {
+        "appid": "2666510",
+        "memo": "Rusty's Retirement",
+        "name": "Rusty's Retirement",
+        "status": "ok",
+        "is_free": false,
+        "initial": 750,
+        "final": 750,
+        "discount": 0
+      },
+      {
+        "appid": "1267910",
+        "memo": "Melvor Idle",
+        "name": "Melvor Idle",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1200,
+        "final": 480,
+        "discount": 60
+      },
+      {
+        "appid": "1091500",
+        "memo": "サイバーパンク2077",
+        "name": "サイバーパンク2077",
+        "status": "ok",
+        "is_free": false,
+        "initial": 8778,
+        "final": 2633,
+        "discount": 70
+      },
+      {
+        "appid": "2947440",
+        "memo": "SILENT HILL f",
+        "name": "SILENT HILL f",
+        "status": "ok",
+        "is_free": false,
+        "initial": 8580,
+        "final": 2402,
+        "discount": 72
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T21:08:45+09:00",
+    "items": [
+      {
+        "appid": "5279840",
+        "memo": "SCRAPSCRAP",
+        "name": "SCRAPSCRAP",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1150,
+        "final": 920,
+        "discount": 20
+      },
+      {
+        "appid": "3446770",
+        "memo": "桜降る代に決闘を ~絢爛競演~",
+        "name": "桜降る代に決闘を ~絢爛競演~ ",
+        "status": "ok",
+        "is_free": false,
+        "initial": 3000,
+        "final": 3000,
+        "discount": 0
+      },
+      {
+        "appid": "3681610",
+        "memo": "ドラゴンクエストモンスターズ4",
+        "name": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+        "status": "ok",
+        "is_free": false,
+        "initial": 7700,
+        "final": 7700,
+        "discount": 0
+      },
+      {
+        "appid": "2379780",
+        "memo": "Balatro",
+        "name": "Balatro",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1700,
+        "final": 1700,
+        "discount": 0
+      },
+      {
+        "appid": "1473350",
+        "memo": "(the) Gnorp Apologue",
+        "name": "(the) Gnorp Apologue",
+        "status": "ok",
+        "is_free": false,
+        "initial": 720,
+        "final": 720,
+        "discount": 0
+      },
+      {
+        "appid": "2666510",
+        "memo": "Rusty's Retirement",
+        "name": "Rusty's Retirement",
+        "status": "ok",
+        "is_free": false,
+        "initial": 750,
+        "final": 750,
+        "discount": 0
+      },
+      {
+        "appid": "1267910",
+        "memo": "Melvor Idle",
+        "name": "Melvor Idle",
+        "status": "ok",
+        "is_free": false,
+        "initial": 1200,
+        "final": 480,
+        "discount": 60
+      },
+      {
+        "appid": "1091500",
+        "memo": "サイバーパンク2077",
+        "name": "サイバーパンク2077",
+        "status": "ok",
+        "is_free": false,
+        "initial": 8778,
+        "final": 2633,
+        "discount": 70
+      },
+      {
+        "appid": "2947440",
+        "memo": "SILENT HILL f",
+        "name": "SILENT HILL f",
+        "status": "ok",
+        "is_free": false,
+        "initial": 8580,
+        "final": 2402,
+        "discount": 72
+      }
+    ]
+  }
+]
